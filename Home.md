@@ -1,1 +1,3 @@
-Welcome to the Time-Insight wiki!
+[[Getting Started]]
+
+[[Licence]]

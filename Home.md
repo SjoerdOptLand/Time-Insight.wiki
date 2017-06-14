@@ -10,6 +10,8 @@
 # Developers Guide
 [[Start Developing]]
 
+[[Publishing Instructions]]
+
 [[Coding Conventions]]
 
 [[Licence]]

@@ -1,0 +1,8 @@
+# Hover to grab a tag
+If the task you will work on now already figures in the current sheet, just select the cell. When hovering over the 'Start' button, you will see that the tag is copied to the input field. Just click 'Start' and you're ready to go!
+
+# Switch to
+Switching seamlessly to another task? Save a click on 'Stop' by immediately entering the new tag and clicking 'Switch to'.
+
+# Click and hold to antedate
+Already working for an hour, and forgot to punch? No worries, just push-and-hold the 'Start' button. You will notice a small menu to antedate your start.

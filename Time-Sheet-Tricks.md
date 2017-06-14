@@ -44,9 +44,9 @@ Your manager might want to have a look at your time sheet. Consider sharing your
 
 If you only want to share a part of it, or a summarised view or chart, there is a trick:
 1. Create another spreadsheet document.
-2. Import the data that you want to expose from your document by means of the IMPORTRANGE function:
+2. Import the data that you want to expose from your document by means of the IMPORTRANGE function (copy the document identifier from the original spreadsheet's URL):
 
-    =IMPORTRANGE("1SaoQI_hijP0umrYGw8Tnpc4Jhy6TMZfAW-vYRXlPdOI";"Monthly Overview!D6:AA7")
+`=IMPORTRANGE("1SaoQI_hijP0umrYGw8Tnpc4Jhy6TMZfAW-vYRXlPdOI";"Monthly Overview!D6:AA7")`
 
 3. You will need to give your permission once.
 4. Share this newly created spreadsheet as read-only with your manager (or else he might tweak the formula to get access to other parts of your top-secret initial spreadsheet).

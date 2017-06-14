@@ -1,0 +1,1 @@
+Time Insight is provided on an "as-is" basis, with no guarantee implied. Use at your own risk.

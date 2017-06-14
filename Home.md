@@ -8,7 +8,7 @@
 [[Terms of Service]]
 
 # Developers Guide
-[[Getting Started]]
+[[Start Developing]]
 
 [[Coding Conventions]]
 

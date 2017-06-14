@@ -3,7 +3,7 @@ When tags are extracted from your calendar, they are added to the sheet in order
 
 You may also want to insert empty rows or headings to create some overview. Go ahead, Time Insight will try to respect your ordering as much as possible.
 
-# Summarise by putting multiple tags on the same row
+# Summarise by concatenating multiple tags
 Did you commit typing errors, creating two rows for the same activity? No problem, just put the two tags in the same cell (e.g. `#e-mail, #email`), and Time Insight will add up both tags as if they were the same.
 
 Of course, you can use the same feature to group together activities to gain insight. For example, you could create a sheet that just gives an overview over your research and teaching activities:

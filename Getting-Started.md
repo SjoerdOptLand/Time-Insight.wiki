@@ -9,6 +9,8 @@ Let us take create a time sheet from your appointments of current week.
 
 Now you should see the total number of hours spent on each hashtag in the current week.
 
+To update the sheet, after changes in your Calendar, select the menu option Add-ons > Time Insight > Update current sheet.
+
 # Use the punch clock
 Creating and modifying appointments in your calendar is useful when planning or when you are catching up with your time sheet. However, there is no moment like now (_that’s why it’s called the present_) to record what you are doing.
 

@@ -50,3 +50,8 @@ If you only want to share a part of it, or a summarised view or chart, there is 
 
 3. You will need to give your permission once.
 4. Share this newly created spreadsheet as read-only with your manager (or else he might tweak the formula to get access to other parts of your top-secret initial spreadsheet).
+
+# Create invoices and other reports
+Other add-ons use the same hashtag convention, but generate reports that may better suit your needs:
+
+  * [TimeSheet](https://chrome.google.com/webstore/detail/timesheet/nebngbhpfeiihkkpkgfignmdfikfpclb?utm_source=permalink)
